@@ -1,0 +1,109 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #f4f4f4;
+            font-family: 'Arial', sans-serif;
+            color: #333;
+            padding: 20px;
+            margin: 0 auto;
+            max-width: 1200px;
+            line-height: 1.6;
+        }
+        h1 {
+            text-align: center;
+            color: #004080;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        section {
+            background-color: #ffffff;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        section h2 {
+            color: #004080;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+        section p {
+            margin-bottom: 15px;
+        }
+        nav {
+            background-color: #ffffff;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        nav h2 {
+            color: #004080;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+        ul {
+            list-style-type: disc;
+            padding-left: 30px;
+        }
+        li {
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        article {
+            background-color: #e8f4fd;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        article h3 {
+            color: #004080;
+            margin-bottom: 10px;m
+            font-size: 1.5em;
+        }
+        article p {
+            font-style: italic;
+            color: #555;
+        }
+        footer {
+            background-color: #004080;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            border-radius: 10px;
+            margin-top: 40px; 
+            font-size: 16px;
+        }
+        footer p {
+            margin: 10px 0;
+            font-size: 1.1em;
+        }
+        footer a {
+            color: #ffcc00;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            section, nav, article {
+                padding: 20px;
+            }
+            ul {
+                padding-left: 20px;
+            }
+        }
+    
